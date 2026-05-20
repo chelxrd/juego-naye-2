@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memoriz de Naye ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>🧠 Memoriz de Naye: Edición Experta 💖</h1>
+        
+        <div class="stats-panel">
+            <div id="lives">Vidas: <span id="hearts-container">❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️</span></div>
+            <div id="timer">Tiempo: <span>90</span>s</div>
+            <div id="moves">Movimientos: <span>0</span></div>
+        </div>
+
+        <div id="game-status-text">Preparando el tablero...</div>
+
+        <!-- Tablero de 24 cartas -->
+        <div class="grid-tablero" id="tablero"></div>
+
+        <!-- Pantalla de Estado final -->
+        <div class="message-box" id="msgBox">
+            <p id="msgText"></p>
+            <button id="actionBtn">Iniciar Desafío 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
